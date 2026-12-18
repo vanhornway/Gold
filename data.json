@@ -1,12 +1,12 @@
 {
-  "timestamp_utc": "2026-12-18 12:00 UTC",
+  "timestamp_utc": "2026-12-18 21:37 UTC",
   "spot": {
     "price": 4119.55,
     "change": -3.85
   },
   "gld": {
-    "price": 339.19,
-    "change": 0.31
+    "price": 333.99,
+    "change": -2.0
   },
   "conviction": {
     "bullion": 72,
@@ -65,7 +65,7 @@
       335.36,
       335.09,
       339.19,
-      339.19
+      333.99
     ],
     "bullion_conv": [
       72,
